@@ -1,1 +1,1 @@
-* [IMF Utility Architecture Design](NetflixIMFUtilityArchitectureDesign)
+* [IMF Utility Architecture Design](IMFUtilityArchitectureDesign)
